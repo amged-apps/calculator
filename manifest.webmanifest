@@ -1,0 +1,35 @@
+{
+    "name": "آلة حاسبة علمية",
+    "short_name": "حاسبة",
+    "description": "آلة حاسبة علمية ملوّنة تشتغل من غير نت، وبتفتكر السجل والذاكرة.",
+    "lang": "ar",
+    "dir": "rtl",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "display_override": ["standalone", "minimal-ui"],
+    "orientation": "portrait",
+    "background_color": "#0e2b28",
+    "theme_color": "#123c34",
+    "categories": ["utilities", "productivity", "education"],
+    "icons": [
+        {
+            "src": "icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
