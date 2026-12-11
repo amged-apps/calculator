@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آلة حاسبة علمية</title>
+<meta name="description" content="آلة حاسبة علمية ملوّنة تشتغل من غير نت، وبتفتكر السجل والذاكرة.">
+<meta name="theme-color" content="#123c34">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="حاسبة">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main class="app">
+    <header class="bar">
+        <div class="modes" role="group" aria-label="وحدة الزاوية">
+            <button type="button" class="mode is-on" data-deg="1" aria-pressed="true">DEG</button>
+            <button type="button" class="mode" data-deg="0" aria-pressed="false">RAD</button>
+        </div>
+        <span class="memflag" id="memflag" aria-hidden="true">M</span>
+    </header>
+
+    <div class="display">
+        <div class="expr" id="expr" dir="ltr"><span class="hint">اكتب العملية من المفاتيح</span></div>
+        <div class="out is-idle" id="out" dir="ltr" role="status" aria-live="polite">0</div>
+    </div>
+
+    <div class="membar">
+        <button type="button" class="mem" data-mem="clear">MC</button>
+        <button type="button" class="mem" data-mem="recall">MR</button>
+        <button type="button" class="mem" data-mem="add">M+</button>
+        <button type="button" class="mem" data-mem="subtract">M−</button>
+    </div>
+
+    <div class="keys" id="keys"></div>
+
+    <section class="history">
+        <div class="history-head">
+            <h2>السجل</h2>
+            <button type="button" class="link" id="clearhistory" hidden>مسح السجل</button>
+        </div>
+        <div class="history-list" id="history"></div>
+        <p class="history-empty" id="historyempty">لسه مفيش عمليات. أي عملية بتدوس = بتتسجل هنا.</p>
+    </section>
+</main>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
